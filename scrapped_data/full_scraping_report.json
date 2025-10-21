@@ -1,0 +1,123 @@
+{
+  "timestamp": "2025-10-21T18:19:45.197671",
+  "scraping_session": "Full Question Scraper v3.0",
+  "statistics": {
+    "total_questions": 50,
+    "mock_exam_questions": 50,
+    "real_links": 712,
+    "exam_boards": [
+      "UPSC",
+      "IBPS",
+      "SSC"
+    ],
+    "subjects": [
+      "environment",
+      "economics",
+      "reasoning",
+      "mathematics",
+      "science_technology",
+      "general_studies",
+      "current_affairs",
+      "english",
+      "decision_making",
+      "data_interpretation",
+      "comprehension",
+      "art_culture",
+      "geography",
+      "modern_history",
+      "medieval_history",
+      "quantitative_aptitude",
+      "ancient_history",
+      "indian_polity"
+    ],
+    "difficulty_levels": [
+      "Hard",
+      "Medium",
+      "Easy"
+    ],
+    "total_marks": 101.5,
+    "years_covered": [
+      2024
+    ]
+  },
+  "subject_breakdown": {
+    "ancient_history": {
+      "count": 1,
+      "marks": 2.0
+    },
+    "medieval_history": {
+      "count": 1,
+      "marks": 2.0
+    },
+    "modern_history": {
+      "count": 1,
+      "marks": 2.0
+    },
+    "geography": {
+      "count": 1,
+      "marks": 2.0
+    },
+    "indian_polity": {
+      "count": 1,
+      "marks": 2.0
+    },
+    "economics": {
+      "count": 1,
+      "marks": 2.0
+    },
+    "science_technology": {
+      "count": 1,
+      "marks": 2.0
+    },
+    "environment": {
+      "count": 1,
+      "marks": 2.0
+    },
+    "current_affairs": {
+      "count": 1,
+      "marks": 2.0
+    },
+    "art_culture": {
+      "count": 1,
+      "marks": 2.0
+    },
+    "reasoning": {
+      "count": 2,
+      "marks": 3.5
+    },
+    "quantitative_aptitude": {
+      "count": 1,
+      "marks": 2.5
+    },
+    "data_interpretation": {
+      "count": 1,
+      "marks": 2.5
+    },
+    "comprehension": {
+      "count": 1,
+      "marks": 2.5
+    },
+    "decision_making": {
+      "count": 1,
+      "marks": 2.5
+    },
+    "mathematics": {
+      "count": 1,
+      "marks": 2
+    },
+    "english": {
+      "count": 1,
+      "marks": 2
+    },
+    "general_studies": {
+      "count": 32,
+      "marks": 64.0
+    }
+  },
+  "files_generated": [
+    "complete_question_set.csv",
+    "mock_exam_50_questions.csv",
+    "real_upsc_links.csv",
+    "full_scraping_report.json"
+  ]
+}

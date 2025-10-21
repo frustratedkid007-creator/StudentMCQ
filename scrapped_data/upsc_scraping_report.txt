@@ -1,0 +1,20 @@
+UPSC SCRAPING TEST REPORT
+==================================================
+
+Scraping Timestamp: 2025-10-21T18:04:33.162955
+Website Scraped: UPSC (upsc.gov.in)
+Links Found: 0
+Pdf Links: 0
+Page Links: 0
+Sample Questions Created: 3
+Subjects Covered:
+  - general_knowledge
+  - history
+  - economics
+Output Files:
+  - upsc_scraped_links.csv
+  - upsc_sample_questions.csv
+  - upsc_scraping_report.txt
+
+Files saved to: C:\Users\PC\Documents\Projects\StudentsMCQ\scrapped_data\csv
+Log file: C:\Users\PC\Documents\Projects\StudentsMCQ\scrapped_data\test_scraper.log

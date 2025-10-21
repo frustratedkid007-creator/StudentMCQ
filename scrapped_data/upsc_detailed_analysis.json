@@ -1,0 +1,104 @@
+{
+  "timestamp": "2025-10-21T18:06:41.611087",
+  "scraping_session": "Enhanced UPSC Scraper v2.0",
+  "summary": {
+    "total_links_found": 46,
+    "pdf_links": 1,
+    "page_links": 45,
+    "questions_created": 7,
+    "exam_types_covered": [
+      "CIVIL_SERVICES_PRELIMS"
+    ],
+    "subjects_covered": [
+      "environment",
+      "geography",
+      "quantitative_aptitude",
+      "indian_polity",
+      "modern_history",
+      "economics",
+      "reasoning"
+    ],
+    "difficulty_levels": [
+      "Easy",
+      "Medium"
+    ],
+    "total_marks": 15.0
+  },
+  "subject_breakdown": {
+    "indian_polity": {
+      "count": 1,
+      "total_marks": 2,
+      "difficulty_levels": [
+        "Medium"
+      ],
+      "topics": [
+        "Indian Constitution"
+      ]
+    },
+    "geography": {
+      "count": 1,
+      "total_marks": 2,
+      "difficulty_levels": [
+        "Easy"
+      ],
+      "topics": [
+        "Indian Geography"
+      ]
+    },
+    "modern_history": {
+      "count": 1,
+      "total_marks": 2,
+      "difficulty_levels": [
+        "Easy"
+      ],
+      "topics": [
+        "Freedom Struggle"
+      ]
+    },
+    "economics": {
+      "count": 1,
+      "total_marks": 2,
+      "difficulty_levels": [
+        "Medium"
+      ],
+      "topics": [
+        "Development Economics"
+      ]
+    },
+    "environment": {
+      "count": 1,
+      "total_marks": 2,
+      "difficulty_levels": [
+        "Easy"
+      ],
+      "topics": [
+        "Environment & Climate Change"
+      ]
+    },
+    "reasoning": {
+      "count": 1,
+      "total_marks": 2.5,
+      "difficulty_levels": [
+        "Medium"
+      ],
+      "topics": [
+        "Coding-Decoding"
+      ]
+    },
+    "quantitative_aptitude": {
+      "count": 1,
+      "total_marks": 2.5,
+      "difficulty_levels": [
+        "Medium"
+      ],
+      "topics": [
+        "Averages"
+      ]
+    }
+  },
+  "files_generated": [
+    "upsc_enhanced_links.csv",
+    "upsc_comprehensive_questions.csv",
+    "upsc_detailed_analysis.json"
+  ]
+}
